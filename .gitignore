@@ -24,3 +24,5 @@ outputs/tables/*
 .idea/
 .DS_Store
 Thumbs.db
+
+.idea/
